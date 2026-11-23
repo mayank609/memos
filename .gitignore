@@ -11,12 +11,9 @@ coverage.out
 dist/
 
 # Local development files
-.env
-.env.*
 !.env.example
 .DS_Store
 .idea/
-.vscode/
 /.worktrees/
 # Local browser automation screenshots, snapshots, logs and audit scripts
 /.playwright-mcp/
@@ -24,3 +21,5 @@ dist/
 # when --config.store-dir is set without an existing store; it contains a
 # symlink back to the workspace.
 .pnpm-store/
+config.bat
+node_modules
