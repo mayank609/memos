@@ -6,8 +6,8 @@
     "node": ">=24"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "release": "vite build --mode release --outDir=../server/frontend/dist --emptyOutDir",
     "lint": "tsc --noEmit --skipLibCheck && biome check src tests",
     "lint:fix": "biome check --write src tests",
